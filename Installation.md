@@ -19,12 +19,15 @@ Finally, get your [Google Application Credentials](https://cloud.google.com/docs
 
 2. Navigate to where repo is
 
-3. Create virtual env and activate it
+3. Create virtual env then activate
 ```
 .\env\Scripts\Activate.ps1
 ```
 
 4. Install requires module
+```
+pip install -r requirements.txt
+```
 
 5. Specify GOOGLE_APPLICATION_CREDENTIALS
 ```
