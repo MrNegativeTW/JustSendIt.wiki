@@ -7,10 +7,12 @@
   - Cloud Datastore
   - Cloud Storage
 
+
 ## Setting up GCP
 
-
-Finally, get your [Google Application Credentials](https://cloud.google.com/docs/authentication/getting-started#cloud-console), which will look like this `CloudComputing-83d324f326ef.json`.
+// TODO
+<br><br>
+Finally, get your [Google Application Credentials](https://cloud.google.com/docs/authentication/getting-started#cloud-console), which will look like this `CloudComputing-83d324f326ef.json` in my case.
 
 
 ## Setting up local dev env
@@ -21,27 +23,44 @@ Finally, get your [Google Application Credentials](https://cloud.google.com/docs
 
 3. Create virtual env then activate
 ```
-.\env\Scripts\Activate.ps1
+// PowerShell
+> .\env\Scripts\Activate.ps1
+
+// macOS Terminal
+$ source /env/bin/activate
 ```
 
-4. Install requires module
+4. Install modules
 ```
 pip install -r requirements.txt
 ```
 
 5. Specify GOOGLE_APPLICATION_CREDENTIALS
 ```
-$env:GOOGLE_APPLICATION_CREDENTIALS="C:\Users\Trevor\Documents\GitLab\CloudComputeFinalProject\CloudComputing-83d324f326ef.json"
+// PowerShell
+> $env:GOOGLE_APPLICATION_CREDENTIALS="C:\PATH\TO\CREDENTIALS.json"
+
+// macOS Terminal
+$ export GOOGLE_APPLICATION_CREDENTIALS="/PATH/TO/CREDENTIALS.json"
 ```
 
 ## Modify Source Code
-Change these settings base on your GCP settings.
-- Bucket
+Change Bucket's name depends on your setting.
 ```
 bucket = client.get_bucket("YOUR_NAME_HERE.appspot.com")
 ```
 
+## Testing on the local machine.
+```
+// PowerShell
+> python .\main.py
 
-## Deploy to GCP
+// macOS Terminal
+$ python3 main.py
+```
+## Deploy
+```
 `gcloud app deploy`
-Done.
+```
+
+## Final Result
