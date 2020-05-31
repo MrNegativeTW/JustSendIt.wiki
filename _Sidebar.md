@@ -1,2 +1,2 @@
-- Home
-- Installation
+- [Home](https://github.com/MrNegativeTW/JustSendIt/wiki)
+- [Installation](https://github.com/MrNegativeTW/JustSendIt/wiki/Installation)
