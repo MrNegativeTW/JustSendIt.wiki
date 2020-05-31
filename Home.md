@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://fakeimg.pl/128x128/" width="128" height="128">
+<img src="https://i.imgur.com/MSe2neB.png" width="128" height="128">
 
 <h1>Just Send It</h1>
 <h4>
