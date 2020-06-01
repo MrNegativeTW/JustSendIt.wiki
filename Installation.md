@@ -1,5 +1,7 @@
 ## Requirements
-- Windows, macOS, Linux
+- System
+  - For Windows, you will need PowerShell.
+  - For macOS, Linux, ... etc, you will need a terminal.
 - Python 3
 - Virtual Env
 - Google Cloud Platform with **Billing** enabled 
@@ -9,27 +11,28 @@
 
 ## Setting up GCP
 
+### App Engine
 // TODO
 
 ### Cloud Storage
 Create your bucket from [Google Cloud Storage Console](https://console.cloud.google.com/storage/create-bucket)
 <br>
 <a target="_blank" href="https://imgur.com/tFckmjA">
-<img src="https://imgur.com/tFckmjA.png" width="512">
+<img src="https://imgur.com/kFBgwIt.png" width="512">
 </a>
 
 
-
-
-<br><br>
-Finally, get your [Google Application Credentials](https://cloud.google.com/docs/authentication/getting-started#cloud-console), which will look like this `CloudComputing-83d324f326ef.json` in my case.
+### Get Credentials
+Get your Credentials from [Google Application Credentials](https://cloud.google.com/docs/authentication/getting-started#cloud-console), which will look like this `CloudComputing-83d324f326ef.json` in my case.
 
 
 ## Setting up local dev env
-**Note: You will need `PowerShell` or `Terminal` in this step.**<br>
 1. Clone from GitHub.
-
 2. Navigate to where repo is
+```
+git clone https://github.com/MrNegativeTW/JustSendIt.git
+cd /PATH/TO/REPO
+```
 
 3. Create virtual env then activate
 ```
@@ -57,7 +60,7 @@ $ export GOOGLE_APPLICATION_CREDENTIALS="/PATH/TO/CREDENTIALS.json"
 ## Modify Source Code
 Change Bucket's name depends on your setting.
 ```
-bucket = client.get_bucket("YOUR_NAME_HERE.appspot.com")
+bucket = client.get_bucket("YOUR_BUCKET_NAME_HERE.appspot.com")
 ```
 
 ## Testing on the local machine.
