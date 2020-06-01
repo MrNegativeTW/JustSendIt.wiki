@@ -1,13 +1,14 @@
 <h4 align="center">
-Just like SendAnyWhere but build on the GCP with Python and flask.
+This page will guide you through the basic installation.
 </h4>
 
 <p align="center">
-  <a href="#Requirements">Requirements</a> •
   <a href="#Setup-Google-Cloud-Platform">Setup GCP</a> •
   <a href="#Setup-local-environment">Setup local env</a> •
   <a href="#Modify-Source-Code">Modify Source Code</a> •
-
+  <a href="#Local-machine-test">Local machine test</a> •
+  <a href="#Deploy">Deploy</a> •
+  <a href="#Result"> Result </a>
 </p>
 
 ## Requirements
@@ -75,7 +76,7 @@ Change Bucket's name depends on your setting.
 bucket = client.get_bucket("YOUR_BUCKET_NAME_HERE.appspot.com")
 ```
 
-## Testing on the local machine.
+## Local machine test
 ```
 // PowerShell
 > python .\main.py
@@ -88,4 +89,4 @@ $ python3 main.py
 `gcloud app deploy`
 ```
 
-## Final Result
+## Result
