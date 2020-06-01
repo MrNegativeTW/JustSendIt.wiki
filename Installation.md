@@ -7,10 +7,20 @@
   - Cloud Datastore
   - Cloud Storage
 
-
 ## Setting up GCP
 
 // TODO
+
+### Cloud Storage
+Create your bucket from [Google Cloud Storage Console](https://console.cloud.google.com/storage/create-bucket)
+<br>
+<a target="_blank" href="https://imgur.com/tFckmjA">
+<img src="https://imgur.com/tFckmjA.png" width="512">
+</a>
+
+
+
+
 <br><br>
 Finally, get your [Google Application Credentials](https://cloud.google.com/docs/authentication/getting-started#cloud-console), which will look like this `CloudComputing-83d324f326ef.json` in my case.
 
