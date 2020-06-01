@@ -1,3 +1,15 @@
+<h4 align="center">
+Just like SendAnyWhere but build on the GCP with Python and flask.
+</h4>
+
+<p align="center">
+  <a href="#Requirements">Requirements</a> •
+  <a href="#Setup-Google-Cloud-Platform">Setup GCP</a> •
+  <a href="#Setup-local-environment">Setup local env</a> •
+  <a href="#Modify-Source-Code">Modify Source Code</a> •
+
+</p>
+
 ## Requirements
 - System
   - For Windows, you will need PowerShell.
@@ -9,7 +21,7 @@
   - Cloud Datastore
   - Cloud Storage
 
-## Setting up GCP
+## Setup Google Cloud Platform
 
 ### App Engine
 // TODO
@@ -26,7 +38,7 @@ Create your bucket from [Google Cloud Storage Console](https://console.cloud.goo
 Get your Credentials from [Google Application Credentials](https://cloud.google.com/docs/authentication/getting-started#cloud-console), which will look like this `CloudComputing-83d324f326ef.json` in my case.
 
 
-## Setting up local dev env
+## Setup local environment
 1. Clone from GitHub.
 2. Navigate to where repo is
 ```
