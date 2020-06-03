@@ -50,9 +50,11 @@ cd /PATH/TO/REPO
 3. Create virtual env then activate
 ```
 // PowerShell
+> virtualenv env
 > .\env\Scripts\Activate.ps1
 
 // macOS Terminal
+$ virtualenv env
 $ source /env/bin/activate
 ```
 
