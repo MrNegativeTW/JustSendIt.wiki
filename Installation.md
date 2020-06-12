@@ -12,10 +12,8 @@ This page will guide you through the basic installation.
 </p>
 
 ## Requirements
-- System
-  - For Windows, you will need PowerShell.
-  - For macOS, Linux, ... etc, you will need a terminal.
-- Python 3
+- PowerShell(**NOT CMD**) or regular terminal
+- Python 3.7 Above
 - Virtual Env
 - Google Cloud Platform with **Billing** enabled 
   - App Engine
@@ -88,7 +86,8 @@ $ python3 main.py
 ```
 ## Deploy
 ```
-`gcloud app deploy`
+gcloud app deploy
 ```
 
 ## Result
+![ScreenShot](https://imgur.com/n6aXq0e.png)
