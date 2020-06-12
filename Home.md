@@ -17,7 +17,7 @@ Just like SendAnyWhere but build on the GCP with Python and flask.
   <a href="#Preview">Preview</a> •
   <a href="#key-features">Key Features</a> •
   <a href="https://github.com/MrNegativeTW/JustSendIt/wiki/Installation">Installation</a> •
-  <a href="#license">License</a>
+  <a href="https://github.com/MrNegativeTW/JustSendIt/wiki/License">License</a>
 </p>
 
 </div>
