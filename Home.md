@@ -26,3 +26,8 @@ Just like SendAnyWhere but build on the GCP with Python and flask.
 ![ScreenShot](https://imgur.com/n6aXq0e.png)
 
 ## Key Features
+- Random Background
+- Upload file anywhere
+- Download file anywhere
+- Clean UI
+- **NO ADS**
