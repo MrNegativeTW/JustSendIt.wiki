@@ -14,11 +14,15 @@ Just like SendAnyWhere but build on the GCP with Python and flask.
 ![](https://img.shields.io/badge/License-NotSure-blue.svg?style=flat-square)
 
 <p align="center">
+  <a href="#Preview">Preview</a> •
   <a href="#key-features">Key Features</a> •
-  <a href="#installation">Installation</a> •
+  <a href="https://github.com/MrNegativeTW/JustSendIt/wiki/Installation">Installation</a> •
   <a href="#license">License</a>
 </p>
 
 </div>
 
+## Preview
 ![ScreenShot](https://imgur.com/n6aXq0e.png)
+
+## Key Features
