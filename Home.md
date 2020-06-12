@@ -21,4 +21,4 @@ Just like SendAnyWhere but build on the GCP with Python and flask.
 
 </div>
 
-![ScreenShot](https://fakeimg.pl/1280x720/)
+![ScreenShot](https://imgur.com/n6aXq0e.png)
