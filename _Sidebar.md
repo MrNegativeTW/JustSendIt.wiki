@@ -4,4 +4,5 @@
 
 - [Home](https://github.com/MrNegativeTW/JustSendIt/wiki)
 - [Installation](https://github.com/MrNegativeTW/JustSendIt/wiki/Installation)
+- [Reference](https://github.com/MrNegativeTW/JustSendIt/wiki/Reference)
 - [License](https://github.com/MrNegativeTW/JustSendIt/wiki/License)
