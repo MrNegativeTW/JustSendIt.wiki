@@ -7,6 +7,6 @@ API Reference Documentation: [Datastore Client](https://googleapis.dev/python/da
 ## Google Cloud Storage
 1. [Using Cloud Storage](https://cloud.google.com/appengine/docs/flexible/python/using-cloud-storage?hl=zh-tw#application_code)
 
-2. [Cloud Storage Client Libraries]# (https://cloud.google.com/storage/docs/reference/libraries#using_the_client_library)
+2. [Cloud Storage Client Libraries](https://cloud.google.com/storage/docs/reference/libraries#using_the_client_library)
 
 API Reference Documentation: [Storage Client](https://googleapis.dev/python/storage/latest/client.html)
