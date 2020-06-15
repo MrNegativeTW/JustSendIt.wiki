@@ -10,3 +10,11 @@ API Reference Documentation: [Datastore Client](https://googleapis.dev/python/da
 2. [Cloud Storage Client Libraries](https://cloud.google.com/storage/docs/reference/libraries#using_the_client_library)
 
 API Reference Documentation: [Storage Client](https://googleapis.dev/python/storage/latest/client.html)
+
+## Architecture
+pallets
+/
+flask-website
+
+- [pallets](https://github.com/pallets) / [flask-website](https://github.com/pallets/flask-website)
+- [realpython](https://github.com/realpython) / [discover-flask](https://github.com/realpython/discover-flask)
