@@ -12,6 +12,7 @@ This page will guide you through the basic installation.
 </p>
 
 ## Requirements
+- [Cloud SDK](https://cloud.google.com/sdk/docs/downloads-versioned-archives)
 - PowerShell(**NOT CMD**) or regular terminal
 - Python 3.7 Above
 - Virtual Env
