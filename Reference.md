@@ -1,4 +1,4 @@
-Some doc I use for my development.
+Some doc I use for dev.
 
 ## Google Cloud Datastore
 
